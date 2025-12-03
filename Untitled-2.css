@@ -1,0 +1,7 @@
+h1{color:red;font-size: 25px; text-align: center;background-color:#000000}
+h2{color:rgb(255,255,255);background-color:hsl(100, 100%, 50%);font-weight:lighter;}
+h3{background-color:yellow;text-decoration:overline;line-height: 2;word-spacing: 0.5em}
+p{color:hsl(266 55% 43.5%);font-variant: small-caps}
+ul{background-color:hsl(199 59.9% 48.8%);letter-spacing: 0.05em}
+ol{color:lightgray;background-color:hsl(199 100% 100%);letter-spacing: 0.05em}
+body{background-color:hsla(303, 85%, 34%, 1)}
